@@ -1,11 +1,11 @@
-# TWRP for the Samsung Galaxy J7 2016
+# PitchBlack Recovery Project (PBRP) for the Samsung Galaxy Tab A 10.1 (2016) S-Pen Wi-Fi
 
-TWRP device tree for Samsung Galaxy J7 2016 (`gtanotexlwifi`), based on the TWRP AOSP 12.1 manifest.
+PitchBlack Recovery Project (PBRP) device tree for Samsung Galaxy Tab A 10.1 (2016) S-Pen Wi-Fi (`gtanotexlwifi`, Exynos 7870), based on Android 12.1.
 
 ## Build
 ```bash
 source build/envsetup.sh
-lunch twrp_gtanotexlwifi-eng
-mka recoveryimage
+lunch pb_gtanotexlwifi-eng
+mka pbrp
 ```
 The recovery image is `out/target/product/gtanotexlwifi/recovery.img`.
